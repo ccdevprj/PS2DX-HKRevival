@@ -1,31 +1,38 @@
 # Gundam DX · 連邦 vs. 自護 DX
 
-**HK v6 R3 · TW v6 R2 · EN v1**　·　**DX Mesh 1.0 r4**　·　**Android ARM64 0.1.2 preview**
+**HK v6 R4 · TW v6 R3 · EN v1**　·　**DX Mesh 1.0 r5**　·　**Android ARM64 0.1.3 preview**
 
-[下載補丁及 Mesh · Release downloads](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r4)　·　[四人對戰 · 2v2 LAN](#mesh-setup)　·　[Android](Android.md)　·　[光碟核對 · Disc checks](#checksums)
+[下載補丁及 Mesh · Release downloads](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r5)　·　[四人對戰 · 2v2 LAN](#mesh-setup)　·　[Android](Android.md)　·　[光碟核對 · Disc checks](#checksums)
 
 適用於 PS2《機動戦士ガンダム 連邦vs.ジオンDX》日版 **SLPM-65076 v1.02**。請自備原碟備份。部分文字仍為日文。  
 For *Mobile Suit Gundam Federation vs. Zeon DX* on PS2. Use your own Japanese disc backup. Some text, including certain player names, remains in Japanese. No game, BIOS or emulator is included.
 
-## 今次修正 · What's fixed
+## 一碟兩用 · Use one disc offline and online
+
+**每種語言只需一個 ISO · One ISO per language**
+
+- **單機**　直接開啟譯本，在主選單用 1P 按 **SELECT** 開秘技選單。↑↓ 揀項目，←→ 改設定，△ 全關，× 返回。請另存進度。
+- **連線**　四人更新至同一版電腦 Mesh，各自匯入平時單機用嘅譯本。每人可以用唔同語言。開局同留房再戰都會自動清除七項秘技並鎖住選單。檢查失敗會停止對戰。
+- **Offline**　Start the ISO directly. At the main menu press **SELECT** on controller 1. Use ↑↓ to choose, ←→ to change, △ to reset all and × to close. Keep a separate save.
+- **LAN**　Update all four desktop Mesh clients and choose the same ISO you use offline. Languages can differ. Mesh clears all seven built-in cheats, disables their menu and checks the lock throughout each battle and rematch. A failed check stops play. To play offline again, close Mesh and start the ISO fresh. Skip old save states.
 
 香港版及台灣版已補回片頭捲動文字、兩個標示及 15 個自動選用的機師名。輸入名字時，由「全形」按 ↑ 移到「自動」，按 ○ 換名，再按 START 確認。日文輸入鍵盤仍可使用。
 
 Both Chinese editions now translate the opening scroll, its two labels and all 15 automatic pilot names. On the HK name screen, press ↑ from 全形 to 自動, press ○ to cycle names and press START to confirm. The Japanese keyboard remains available.
 
-請用日版原碟重新製作，然後直接啟動新 ISO。連線請用新版 Mesh 重新匯入 Standard。  
-Rebuild from a clean Japanese ISO and boot it without loading an old save state. For LAN play, update Mesh and reimport the new Standard disc.
+請用日版原碟重新製作或核對下方 SHA-256。換語言時請由原碟開始。  
+Use your own clean Japanese disc or an ISO matching the SHA-256 below. Always patch the original when changing languages.
 
 ## 揀下載檔案 · Choose a download
 
 | 用途 · Use | 檔案 · File | 開啟 · Open |
 | --- | --- | --- |
-| 離線補丁 · Offline · Windows x64 / macOS 12+ Universal | `DX-Patchers-1.0-r4.zip` | Standard 或 Practice → 系統 / platform → zh-HK, zh-TW or en |
-| Mesh · Windows x64 | `DX-Mesh-1.0-r4-windows-amd64.zip` | `DXLAN.exe` |
-| Mesh · Mac · Apple silicon | `DX-Mesh-1.0-r4-macos-arm64.zip` | `DX HK Mesh.app` |
-| Mesh · Linux x64 | `DX-Mesh-1.0-r4-linux-amd64.zip` | `Start DX Mesh.sh` |
-| Mesh · Linux ARM64 · 實驗版 / experimental | `DX-Mesh-1.0-r4-linux-arm64.zip` | `Start DX Mesh.sh` |
-| [Android 9+ · ARM64 · 預覽版 / preview](Android.md) | `DX-Mesh-0.1.2-preview-android-arm64.apk` | DX Mesh + ARMSX2 |
+| 離線補丁 · Offline · Windows x64 / macOS 12+ Universal | `DX-Patchers-1.0-r5.zip` | 系統 / platform → zh-HK, zh-TW or en |
+| Mesh · Windows x64 | `DX-Mesh-1.0-r5-windows-amd64.zip` | `DXLAN.exe` |
+| Mesh · Mac · Apple silicon | `DX-Mesh-1.0-r5-macos-arm64.zip` | `DX HK Mesh.app` |
+| Mesh · Linux x64 | `DX-Mesh-1.0-r5-linux-amd64.zip` | `Start DX Mesh.sh` |
+| Mesh · Linux ARM64 · 實驗版 / experimental | `DX-Mesh-1.0-r5-linux-arm64.zip` | `Start DX Mesh.sh` |
+| [Android 9+ · ARM64 · 預覽版 / preview](Android.md) | `DX-Mesh-0.1.3-preview-android-arm64.apk` | DX Mesh + ARMSX2 |
 
 在發佈頁核對 `SHA256SUMS.txt`，再用檔案對應的 SHA-256 核對下載。請完整解壓縮。舊版補丁請由原碟重新製作。  
 Check the SHA-256 of `SHA256SUMS.txt` against the release notes, then check your file against its entry. Extract the entire ZIP. Use the named downloads above. The automatic source archives contain guides only. Windows apps are unsigned. Mac apps use local signatures without Apple notarization. Only run a verified copy.
@@ -47,18 +54,16 @@ For solo play, open the patcher with the disc icon. For a LAN match, [start with
    Extract the **zh-HK**, **zh-TW** or **EN** patcher for macOS or Windows x64. Double-click to open it. The screenshots show the previous release. The controls are unchanged.
 2. **選擇日版 ISO · Choose your ISO**　核對碟號 **SLPM-65076 v1.02**，預留 5 GB。請用未修改的日版原碟備份。  
    Check the disc ID above. Choose your own clean Japanese ISO and leave 5 GB free.
-3. **另存新檔 · Save a new copy**　保留原檔，等核對完成後，用新 ISO 重新啟動遊戲。香港版的檔名是 `DX-zh-HK-v6-hk3.iso`。  
+3. **另存新檔 · Save a new copy**　保留原檔，等核對完成後，用新 ISO 重新啟動遊戲。香港版的檔名是 `DX-zh-HK-v6-hk4.iso`。  
    Keep the suggested filename and wait for verification. Boot the new file in your emulator. To change languages, start again from the original.
 
-**離線練習 · Offline Practice**　香港版及台灣版的秘技要用 **Practice** 另做副本。英文版 EN v1 兩款補丁會產生相同的光碟映像。離線時在主選單按 1P **Select**。  
-Choose **Practice** for offline cheats. HK and TW Practice discs are separate and Mesh rejects them. Both desktop EN v1 patchers produce the same disc, including the offline menu. Mesh disables these controls during network play. Use **Standard** or your original disc for Mesh.
 
 <a id="mesh-setup"></a>
 
 ### 2　約朋友對戰 · Host or join a LAN match
 
-四人各用一部電腦，在同一私人網絡開啟 **DX Mesh 1.0 r4**。每人可用不同譯本。  
-Use four computers on one trusted private network. Extract the full desktop package and open **DX Mesh 1.0 r4**. Keep the local control page open.
+四人各用一部電腦，在同一私人網絡開啟 **DX Mesh 1.0 r5**。每人可用不同譯本。  
+Use four computers on one trusted private network. Extract the full desktop package and open **DX Mesh 1.0 r5**. Keep the local control page open.
 
 每人自備 PCSX2 2.8.2、4 MiB 的 PS2 BIOS 和桌面瀏覽器。每份翻譯預留約 5 GB。無互聯網配對或中繼服務，請勿轉發連接埠。  
 Each player needs PCSX2 2.8.2, their own 4 MiB PS2 BIOS, a desktop browser and 5 GB per new translation. Use a trusted private IPv4 network. There is no internet lobby or relay. Keep the local control URL and player profile private and avoid port forwarding.
@@ -95,7 +100,7 @@ Use **Interface language** at the top of the desktop lobby or below the copyrigh
 
 | 步驟 · Step | 香港繁中 | English |
 | --- | --- | --- |
-| 1 · 設定 / Setup | 選日版原碟和翻譯語言，或直接用標準翻譯版。準備 PCSX2 2.8.2 及自己的 BIOS，選「四人直連 P2P」。 | Use PCSX2 2.8.2 and your own BIOS. Choose a clean ISO and patch language, or use a supported standard ISO. Select **Four-player P2P**. |
+| 1 · 設定 / Setup | 選日版原碟和翻譯語言，或直接用統一譯本。準備 PCSX2 2.8.2 及自己的 BIOS，選「四人直連 P2P」。 | Use PCSX2 2.8.2 and your own BIOS. Choose a clean ISO and patch language, or use a verified unified ISO. Select **Four-player P2P**. |
 | 2 · 開房 / Host | 房主按「建立私人房」，只把完整的 `dxp://` 邀請傳給三位朋友。 | Choose **Invite only**. Share the entire `dxp://` invitation privately with your three friends. |
 | 3 · 加入 / Join | 其他三人貼上邀請，按「測速加入」。房間語言只用於溝通。 | Paste the invitation and select **Test and join**. Room language is for conversation. Your ISO sets the game language. |
 | 4 · 開始 / Play | 等四人連線測試通過，再按畫面指示開始。 | Wait for all connections to pass and follow the prompts. |
@@ -116,13 +121,13 @@ Outside a room, block or unblock a recent player or enter their ID. The list sta
 - **連線未通過**　確認四部電腦都在同一私人網絡，避免使用隔離裝置的訪客 Wi-Fi，再試一次。  
   If the connection check fails, avoid guest Wi-Fi that isolates devices. Check the network adapter on each computer.
 - **光碟不符**　核對上方碟號及下方 SHA-256。請用日版原碟重新製作，切勿疊加補丁。  
-  If verification fails, compare the disc ID and SHA-256. Rebuild from the original and keep the Practice copy separate.
+  If verification fails, compare the disc ID and SHA-256. Rebuild from your clean original.
 
 </details>
 
-**[Android · 0.1.2 preview](Android.md)**  
-Android 仍在測試。請另裝 ARMSX2 並啟用 PINE。英文版請從日版原碟製作。手機語音及跨平台對戰尚未確認。  
-The Android preview needs a separate ARMSX2 installation with PINE. For English, import a clean Japanese ISO. Mobile voice is unavailable. Android-to-desktop battles remain unverified.
+**[Android · 0.1.3 preview](Android.md)**  
+Android 預覽版支援三種譯本。連線另需安裝 ARMSX2 及開啟 PINE，暫無手機語音。  
+The Android preview accepts all three editions. Network testing requires a separate ARMSX2 installation with PINE. Mobile voice is unavailable. Android-to-desktop battles remain unverified.
 
 ## 三語版本及玩法 · Languages and play modes
 
@@ -131,12 +136,12 @@ The Android preview needs a separate ARMSX2 installation with PINE. For English,
 | 翻譯 · Translation | 香港繁中 **zh-HK** · 台灣繁中 **zh-TW** · English **EN** |
 | 四人連線 · Desktop Mesh | 四人可各用自己的語言。同一私人網絡，房主分享邀請，另外三人加入。Use the same desktop release for all four players. Each player can choose their own translation. |
 | 語音及再戰 · Voice and rematch | 按鍵發言、靜音。四人同意即可留房再戰。Use push-to-talk or mute. All four human players can vote to play again in the same room. |
-| 離線練習 · Offline Practice | 主選單按 1P **Select**。Press **Select** on controller 1 at the main menu of a Practice copy. |
+| 離線秘技 · Offline cheats | 主選單按 1P **SELECT**。Press **SELECT** on controller 1 at the main menu. |
 
 **離線秘技 · Offline cheats**  
 離線版可選自己或全隊裝甲回滿、主武器及副武器補彈、無限推進力、敵機剩 1 HP、點數和街機續關倒數暫停。上下揀項目，左右調校，△ 全關，× 返回。請用獨立存檔。連線時秘技停用。
 
-Use up/down to select and left/right to change a setting. Triangle clears all settings. Cross returns to the menu. Options include self or team armour refill, main and sub ammo, unlimited boost, enemies at 1 HP, mission points (9,999) and holding the arcade continue timer. Points can affect saves. For multiplayer, use the **standard** patcher or let Mesh patch your original. Cheats are disabled for network play. Never stack the patches.
+Use up/down to select and left/right to change a setting. Triangle clears all settings. Cross returns to the menu. Options include self or team armour refill, main and sub ammo, unlimited boost, enemies at 1 HP, mission points (9,999) and holding the arcade continue timer. Points can affect saves.
 
 ## 一人斷線，電腦接手 · Mesh CPU takeover
 
@@ -156,26 +161,22 @@ These checksums cover the whole ISO. The CRC shown by PCSX2 covers the game exec
 | ISO | PCSX2 CRC | ISO CRC-32 | SHA-256 |
 | --- | --- | --- | --- |
 | 日版原碟 · Original | — | C4CA92F0 | `c68668fc767d56c94a28dca4ca42f3359cd5d22a11b304e97bb27119ad6c0727` |
-| DX-zh-HK | 8F5D20D7 | 8876E36B | `45fdc20794a22506174cbb97a1f9784746a4dd886bc822fd0ced6c3ddbae11ab` |
-| DX-zh-TW | 65E125A3 | B543C886 | `da3b3bff82e20f8dd3cc9d7fe64459e3edc964991c0c51627752b112fa2700dc` |
+| DX-zh-HK | AA5902AF | 5CB43E27 | `e35a01b69c834889f4becb6c297dcea0b61ad56d28a02206c753b5e62725d241` |
+| DX-zh-TW | 7A527B40 | E6F1B513 | `657725ba578b58ff6428ffb563cbb378db9a0570c12eb5394c1192ad2ea6097c` |
 | DX-en | 65EF07FB | 127C9F92 | `664efd6f9623340cbbf9f27f20efdecd6093ade2f55ddce4a50caaa73b98fb7d` |
-| DX-zh-HK-Practice | AA5902AF | 5CB43E27 | `e35a01b69c834889f4becb6c297dcea0b61ad56d28a02206c753b5e62725d241` |
-| DX-zh-TW-Practice | 7A527B40 | E6F1B513 | `657725ba578b58ff6428ffb563cbb378db9a0570c12eb5394c1192ad2ea6097c` |
-| DX-en-Practice | 65EF07FB | 127C9F92 | `664efd6f9623340cbbf9f27f20efdecd6093ade2f55ddce4a50caaa73b98fb7d` |
-| DX-en-android | 155C1E5E | 2B4A1B91 | `780f8425addb929bec6ce2924ad742889b3713f783daca699707c5799050b8f5` |
 
 ## 台灣繁中 · 快速開始
 
-離線遊玩請選 Standard，想使用練習功能請選 Practice。用自己的日版 ISO 建立新檔。連線時選擇標準版或讓 Mesh 直接套用翻譯。四台電腦連上同一個私人區域網路，選「四人直連 P2P」，由一位玩家分享完整邀請。其他三人貼上後按「測速加入」。四人都同意即可留在房間再戰。若電腦接手打完本局，請重新開房。
+使用自己的日版 ISO 建立譯本，單機與連線共用同一個檔案。單機在主選單按 1P SELECT 開啟密技。連線與再戰會自動停用密技。四台電腦連上同一個私人區域網路，選「四人直連 P2P」，由一位玩家分享完整邀請。其他三人貼上後按「測速加入」。四人都同意即可留在房間再戰。若電腦接手打完本局，請重新開房。
 
 ## 日本語 · クイックガイド
 
-日本版の原盤から作成した ISO を用意し、Standard で翻訳版を別ファイルに保存してください。Practice はオフライン練習用です。対戦には同じ LAN 上の PC 4 台と各自の PCSX2 2.8.2、BIOS が必要です。1 人が部屋を作り、招待を残りの 3 人に送ります。各自のゲーム言語は異なっていても構いません。対戦中は練習機能が無効になります。
+日本版の原盤から翻訳版を作成してください。オフラインではメインメニューで 1P の SELECT を押すと練習機能が使えます。同じ ISO で対戦でき、再戦時も練習機能は自動で無効になります。対戦には同じ LAN 上の PC 4 台と各自の PCSX2 2.8.2、BIOS が必要です。1 人が部屋を作り、招待を残りの 3 人に送ります。各自のゲーム言語は異なっていても構いません。対戦中は練習機能が無効になります。
 
 ## 測試範圍 · Compatibility
 
-四人桌面版的連線及斷線接手機制經模擬測試。未全面驗證所有平台組合及關卡。  
-Desktop checks cover mixed-language rooms and simulated disconnects. A prior Linux ARM64 test completed a four-player PCSX2 match. We did not repeat a full match for this package. Android gameplay on hardware, cross-platform battles and takeover remain unverified.
+今版已用四部 Linux ARM64 虛擬機，以香港繁中、台灣繁中同英文混合連線，完成一場 PCSX2 對戰同一次留房再戰，並逐幀核對秘技鎖定狀態。  
+Four Linux ARM64 virtual machines completed a mixed-language PCSX2 match and a same-room rematch. Each player’s built-in cheat lock was checked every frame. This test covered one setup. Physical handhelds, cross-platform matches, voice and disconnect recovery were outside this run.
 
 **[支持我們 · Support CC Dev Project](https://ko-fi.com/ccdevprj)**
 
