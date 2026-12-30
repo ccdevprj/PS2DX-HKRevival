@@ -1,22 +1,31 @@
 # Gundam DX · 連邦 vs. 自護 DX
 
-**HK v6 R2 · TW v6 · EN v1**　·　**DX Mesh 1.0 r3**　·　**Android ARM64 0.1.1 preview**
+**HK v6 R3 · TW v6 R2 · EN v1**　·　**DX Mesh 1.0 r4**　·　**Android ARM64 0.1.2 preview**
 
-[下載補丁及 Mesh · Release downloads](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r3)　·　[四人對戰 · 2v2 LAN](#mesh-setup)　·　[Android](Android.md)　·　[光碟核對 · Disc checks](#checksums)
+[下載補丁及 Mesh · Release downloads](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r4)　·　[四人對戰 · 2v2 LAN](#mesh-setup)　·　[Android](Android.md)　·　[光碟核對 · Disc checks](#checksums)
 
 適用於 PS2《機動戦士ガンダム 連邦vs.ジオンDX》日版 **SLPM-65076 v1.02**。請自備原碟備份。部分文字仍為日文。  
 For *Mobile Suit Gundam Federation vs. Zeon DX* on PS2. Use your own Japanese disc backup. Some text, including certain player names, remains in Japanese. No game, BIOS or emulator is included.
+
+## 今次修正 · What's fixed
+
+香港版及台灣版已補回片頭捲動文字、兩個標示及 15 個自動選用的機師名。輸入名字時，由「全形」按 ↑ 移到「自動」，按 ○ 換名，再按 START 確認。日文輸入鍵盤仍可使用。
+
+Both Chinese editions now translate the opening scroll, its two labels and all 15 automatic pilot names. On the HK name screen, press ↑ from 全形 to 自動, press ○ to cycle names and press START to confirm. The Japanese keyboard remains available.
+
+請用日版原碟重新製作，然後直接啟動新 ISO。連線請用新版 Mesh 重新匯入 Standard。  
+Rebuild from a clean Japanese ISO and boot it without loading an old save state. For LAN play, update Mesh and reimport the new Standard disc.
 
 ## 揀下載檔案 · Choose a download
 
 | 用途 · Use | 檔案 · File | 開啟 · Open |
 | --- | --- | --- |
-| 離線補丁 · Offline · Windows x64 / macOS 12+ Universal | `DX-Patchers-1.0-r3.zip` | Standard 或 Practice → 系統 / platform → zh-HK, zh-TW or en |
-| Mesh · Windows x64 | `DX-Mesh-1.0-r3-windows-amd64.zip` | `DXLAN.exe` |
-| Mesh · Mac · Apple silicon | `DX-Mesh-1.0-r3-macos-arm64.zip` | `DX HK Mesh.app` |
-| Mesh · Linux x64 | `DX-Mesh-1.0-r3-linux-amd64.zip` | `Start DX Mesh.sh` |
-| Mesh · Linux ARM64 · 實驗版 / experimental | `DX-Mesh-1.0-r3-linux-arm64.zip` | `Start DX Mesh.sh` |
-| [Android 9+ · ARM64 · 預覽版 / preview](Android.md) | `DX-Mesh-0.1.1-preview-android-arm64.apk` | DX Mesh + ARMSX2 |
+| 離線補丁 · Offline · Windows x64 / macOS 12+ Universal | `DX-Patchers-1.0-r4.zip` | Standard 或 Practice → 系統 / platform → zh-HK, zh-TW or en |
+| Mesh · Windows x64 | `DX-Mesh-1.0-r4-windows-amd64.zip` | `DXLAN.exe` |
+| Mesh · Mac · Apple silicon | `DX-Mesh-1.0-r4-macos-arm64.zip` | `DX HK Mesh.app` |
+| Mesh · Linux x64 | `DX-Mesh-1.0-r4-linux-amd64.zip` | `Start DX Mesh.sh` |
+| Mesh · Linux ARM64 · 實驗版 / experimental | `DX-Mesh-1.0-r4-linux-arm64.zip` | `Start DX Mesh.sh` |
+| [Android 9+ · ARM64 · 預覽版 / preview](Android.md) | `DX-Mesh-0.1.2-preview-android-arm64.apk` | DX Mesh + ARMSX2 |
 
 在發佈頁核對 `SHA256SUMS.txt`，再用檔案對應的 SHA-256 核對下載。請完整解壓縮。舊版補丁請由原碟重新製作。  
 Check the SHA-256 of `SHA256SUMS.txt` against the release notes, then check your file against its entry. Extract the entire ZIP. Use the named downloads above. The automatic source archives contain guides only. Windows apps are unsigned. Mac apps use local signatures without Apple notarization. Only run a verified copy.
@@ -32,13 +41,13 @@ For solo play, open the patcher with the disc icon. For a LAN match, [start with
 
 ### 1　製作翻譯版 · Patch your disc
 
-<img src="Patcher.png" width="544" alt="DX macOS patcher, HK v6 R2, SLPM-65076 v1.02, showing the ISO picker and CC Dev Project copyright" />
+<img src="Patcher.png" width="544" alt="DX macOS patcher, SLPM-65076 v1.02, showing the ISO picker and CC Dev Project copyright" />
 
 1. **揀版本 · Pick a version**　解壓縮所需語言的補丁，雙擊 macOS 的 `.app` 或 Windows 的 `.exe`。  
-   Extract the **zh-HK**, **zh-TW** or **EN** patcher for macOS or Windows x64. Double-click to open it. The screenshot shows HK v6 R2 on macOS.
+   Extract the **zh-HK**, **zh-TW** or **EN** patcher for macOS or Windows x64. Double-click to open it. The screenshots show the previous release. The controls are unchanged.
 2. **選擇日版 ISO · Choose your ISO**　核對碟號 **SLPM-65076 v1.02**，預留 5 GB。請用未修改的日版原碟備份。  
    Check the disc ID above. Choose your own clean Japanese ISO and leave 5 GB free.
-3. **另存新檔 · Save a new copy**　保留原檔，等核對完成後，用新 ISO 重新啟動遊戲。香港版的檔名是 `DX-zh-HK-v6-hk2.iso`。  
+3. **另存新檔 · Save a new copy**　保留原檔，等核對完成後，用新 ISO 重新啟動遊戲。香港版的檔名是 `DX-zh-HK-v6-hk3.iso`。  
    Keep the suggested filename and wait for verification. Boot the new file in your emulator. To change languages, start again from the original.
 
 **離線練習 · Offline Practice**　香港版及台灣版的秘技要用 **Practice** 另做副本。英文版 EN v1 兩款補丁會產生相同的光碟映像。離線時在主選單按 1P **Select**。  
@@ -48,8 +57,8 @@ Choose **Practice** for offline cheats. HK and TW Practice discs are separate an
 
 ### 2　約朋友對戰 · Host or join a LAN match
 
-四人各用一部電腦，在同一私人網絡開啟 **DX Mesh 1.0 r3**。每人可用不同譯本。  
-Use four computers on one trusted private network. Extract the full desktop package and open **DX Mesh 1.0 r3**. Keep the local control page open.
+四人各用一部電腦，在同一私人網絡開啟 **DX Mesh 1.0 r4**。每人可用不同譯本。  
+Use four computers on one trusted private network. Extract the full desktop package and open **DX Mesh 1.0 r4**. Keep the local control page open.
 
 每人自備 PCSX2 2.8.2、4 MiB 的 PS2 BIOS 和桌面瀏覽器。每份翻譯預留約 5 GB。無互聯網配對或中繼服務，請勿轉發連接埠。  
 Each player needs PCSX2 2.8.2, their own 4 MiB PS2 BIOS, a desktop browser and 5 GB per new translation. Use a trusted private IPv4 network. There is no internet lobby or relay. Keep the local control URL and player profile private and avoid port forwarding.
@@ -64,19 +73,19 @@ Each player needs PCSX2 2.8.2, their own 4 MiB PS2 BIOS, a desktop browser and 5
 
 Use **Interface language** at the top of the desktop lobby or below the copyright on Android. Mesh starts in the browser or device language when supported and remembers your choice. Changing the interface leaves the ISO, spoken language and room preference alone.
 
-<img src="Mesh-Lobby.png" width="700" alt="DX Mesh 1.0 r3 desktop setup showing the ISO, language, invitation and private room controls" />
+<img src="Mesh-Lobby.png" width="700" alt="DX Mesh desktop setup showing the ISO, language, invitation and private room controls" />
 
 <details>
 <summary>繁體中文（台灣） · 查看台灣版介面</summary>
 
-<img src="Mesh-TW.png" width="700" alt="DX Mesh 1.0 r3 台灣繁體中文介面，使用香港版遊戲" />
+<img src="Mesh-TW.png" width="700" alt="DX Mesh 台灣繁體中文介面，使用香港版遊戲" />
 
 </details>
 
 <details>
 <summary>English · View the English interface</summary>
 
-<img src="Mesh-EN.png" width="700" alt="DX Mesh 1.0 r3 in English with the Hong Kong game translation selected" />
+<img src="Mesh-EN.png" width="700" alt="DX Mesh in English with the Hong Kong game translation selected" />
 
 </details>
 
@@ -111,7 +120,7 @@ Outside a room, block or unblock a recent player or enter their ID. The list sta
 
 </details>
 
-**[Android · 0.1.1 preview](Android.md)**  
+**[Android · 0.1.2 preview](Android.md)**  
 Android 仍在測試。請另裝 ARMSX2 並啟用 PINE。英文版請從日版原碟製作。手機語音及跨平台對戰尚未確認。  
 The Android preview needs a separate ARMSX2 installation with PINE. For English, import a clean Japanese ISO. Mobile voice is unavailable. Android-to-desktop battles remain unverified.
 
@@ -147,11 +156,11 @@ These checksums cover the whole ISO. The CRC shown by PCSX2 covers the game exec
 | ISO | PCSX2 CRC | ISO CRC-32 | SHA-256 |
 | --- | --- | --- | --- |
 | 日版原碟 · Original | — | C4CA92F0 | `c68668fc767d56c94a28dca4ca42f3359cd5d22a11b304e97bb27119ad6c0727` |
-| DX-zh-HK | 315493BB | 7F6FB952 | `736504f6823702458828c29516e7b2caf6e1e37111d9fa9d86be4b778996df61` |
-| DX-zh-TW | EA9B88CF | 4B66FEAE | `868e93ccae0c343f6f60eaa722b1e19eb277796b33f2daebeb3b1ddeaf992c8a` |
+| DX-zh-HK | 8F5D20D7 | 8876E36B | `45fdc20794a22506174cbb97a1f9784746a4dd886bc822fd0ced6c3ddbae11ab` |
+| DX-zh-TW | 65E125A3 | B543C886 | `da3b3bff82e20f8dd3cc9d7fe64459e3edc964991c0c51627752b112fa2700dc` |
 | DX-en | 65EF07FB | 127C9F92 | `664efd6f9623340cbbf9f27f20efdecd6093ade2f55ddce4a50caaa73b98fb7d` |
-| DX-zh-HK-Practice | 1450B1C3 | ABAD641E | `4d61ae23ca9333c5217950025e2f2fecb01cafd6501083c307cd0e0d8ff1a73d` |
-| DX-zh-TW-Practice | F528D62C | 18D4833B | `4b12292abe6cc7776b012d937c88cac353d1fbaed1b31b58dff88e13952ac2a5` |
+| DX-zh-HK-Practice | AA5902AF | 5CB43E27 | `e35a01b69c834889f4becb6c297dcea0b61ad56d28a02206c753b5e62725d241` |
+| DX-zh-TW-Practice | 7A527B40 | E6F1B513 | `657725ba578b58ff6428ffb563cbb378db9a0570c12eb5394c1192ad2ea6097c` |
 | DX-en-Practice | 65EF07FB | 127C9F92 | `664efd6f9623340cbbf9f27f20efdecd6093ade2f55ddce4a50caaa73b98fb7d` |
 | DX-en-android | 155C1E5E | 2B4A1B91 | `780f8425addb929bec6ce2924ad742889b3713f783daca699707c5799050b8f5` |
 
