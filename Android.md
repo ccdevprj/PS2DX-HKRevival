@@ -1,9 +1,12 @@
-# DX Mesh · Android ARM64 · 0.1.1 preview
+# DX Mesh · Android ARM64 · 0.1.2 preview
 
-[返回圖解 · Desktop guide](README.md)　·　[下載 · Download](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r3)　·　[授權 · License](LICENSE.md)
+[返回圖解 · Desktop guide](README.md)　·　[下載 · Download](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r4)　·　[授權 · License](LICENSE.md)
 
-**Android 9+ · ARM64 · HK v6 R2 · TW v6 · EN v1**  
-`DX-Mesh-0.1.1-preview-android-arm64.apk` · versionCode 3 · org.ccdev.dxmesh
+**Android 9+ · ARM64 · HK v6 R3 · TW v6 R2 · EN v1**  
+`DX-Mesh-0.1.2-preview-android-arm64.apk` · versionCode 4 · org.ccdev.dxmesh
+
+更新後請用日版原碟重新製作，或重新匯入新版 Standard。離線練習版請直接在模擬器開啟。  
+After updating, import a clean Japanese disc or the new Standard translation. Open Practice directly in your emulator.
 
 ## 香港繁中 · 台灣繁中
 
