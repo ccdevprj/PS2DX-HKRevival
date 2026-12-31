@@ -1,12 +1,12 @@
-# DX Mesh · Android ARM64 · 0.1.3 preview
+# DX Mesh · Android ARM64 · 0.1.4 preview
 
-[返回圖解 · Desktop guide](README.md)　·　[下載 · Download](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r5)　·　[授權 · License](LICENSE.md)
+[返回圖解 · Desktop guide](README.md)　·　[下載 · Download](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r6)　·　[授權 · License](LICENSE.md)
 
-**Android 9+ · ARM64 · HK v6 R4 · TW v6 R3 · EN v1**  
-`DX-Mesh-0.1.3-preview-android-arm64.apk` · versionCode 5 · org.ccdev.dxmesh
+**Android 9+ · ARM64 · HK v6 R5 · TW v6 R4 · EN v2**  
+`DX-Mesh-0.1.4-preview-android-arm64.apk` · versionCode 5 · org.ccdev.dxmesh
 
-三種語言都可以直接匯入今版譯本。單機請在模擬器重新開機，主選單按 1P **SELECT**。  
-All three editions use the same discs as desktop Mesh. To use the offline menu, boot the ISO directly in your emulator and press player 1 **SELECT** at the main menu. Skip old save states.
+三種語言都可以直接匯入今版譯本。單機請在模擬器重新開機，喺主選單或任務地圖等候操作時按 1P **SELECT**。  
+All three editions use the same discs as desktop Mesh. To use the offline menu, boot the ISO directly in your emulator and press player 1 **SELECT** at the main menu or while the mission map is idle. Skip old save states.
 
 ## 香港繁中 · 台灣繁中
 
