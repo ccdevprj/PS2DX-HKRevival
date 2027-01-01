@@ -6,7 +6,9 @@
 
 > [!IMPORTANT]
 > **Preview guide** · DX Mesh for Android and Mac · HK v8 · TW v6 · EN v2  
-> These steps describe a test build. [Public release v1.0-r7](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r7) covers four-player LAN play with Android 0.1.5 and **HK v6 · TW v6 · EN v2**. If you have that release, use [its Android guide](../../Android.md). Wait for a matching release before using the new Internet and two-player features. Do not mix versions.
+> [Download the Mac 1.1.15 and Android 0.1.18 preview apps](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.1.15-preview). Update both devices for Internet play, two-player rooms or handheld-to-Mac battles.
+>
+> These steps describe a test build. [Public release v1.0-r7](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r7) covers four-player LAN play with Android 0.1.5 and **HK v6 · TW v6 · EN v2**. If you have that release, use [its Android guide](../../Android.md).
 
 **Already set up?** [Join over the Internet](#internet) · [Play on the same Wi-Fi](#lan) · [Troubleshooting](#help)
 
