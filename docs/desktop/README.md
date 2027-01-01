@@ -6,7 +6,9 @@
 
 > [!IMPORTANT]
 > **電腦獨立版預覽教學** · HK v8 · TW v6 · EN v2  
-> [公開版 v1.0-r7](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r7) 用 **HK v6 · TW v6 · EN v2**，支援四部電腦喺同一個可信嘅區域網絡對戰同全房語音，介面同下面嘅 Mac 示範有分別。網上對戰、兩人房同掌機連線要等相容版本推出，大家再一齊更新。
+> [下載 Mac 1.1.15 同 Android 0.1.18 預覽版](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.1.15-preview)。要玩網上對戰、兩人房或者用掌機連 Mac，兩邊都要更新。
+>
+> [公開版 v1.0-r7](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r7) 用 **HK v6 · TW v6 · EN v2**，支援四部電腦喺同一個可信嘅區域網絡對戰同全房語音，介面同下面嘅 Mac 示範有分別。
 
 **已經設定好？** [唔同網絡連線](#internet) · [同一個 Wi-Fi](#lan) · [遇到問題](#help)
 
