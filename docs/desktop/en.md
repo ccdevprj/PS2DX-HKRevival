@@ -6,7 +6,9 @@
 
 > [!IMPORTANT]
 > **Standalone desktop preview** · HK v8 · TW v6 · EN v2  
-> [Public release v1.0-r7](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r7) uses **HK v6 · TW v6 · EN v2** and supports four computers on a trusted LAN with room voice. The Mac walkthrough shows a different interface. Wait for compatible preview apps on both sides before using Internet rooms, two-player modes or the handheld steps.
+> [Download the Mac 1.1.15 and Android 0.1.18 preview apps](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.1.15-preview). Update both devices for Internet play, two-player rooms or handheld-to-Mac battles.
+>
+> [Public release v1.0-r7](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r7) uses **HK v6 · TW v6 · EN v2** and supports four computers on a trusted LAN with room voice. The Mac walkthrough shows a different interface.
 
 **Already set up?** [Join over the Internet](#internet) · [Play on the same Wi-Fi](#lan) · [Troubleshooting](#help)
 
