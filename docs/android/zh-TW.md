@@ -6,7 +6,9 @@
 
 > [!IMPORTANT]
 > **Android 與 Mac 預覽版教學** · HK v8 · TW v6 · EN v2  
-> 以下介紹預覽版功能。[公開版 v1.0-r7](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r7) 搭配 Android 0.1.5 與 **HK v6 · TW v6 · EN v2**，適用於四人在同一個區域網路對戰。使用公開版請看[原版 Android 教學](../../Android.md)。若想跨網路連線或建立雙人房，請等相容版本推出後再一起更新。
+> [下載 Mac 1.1.15 與 Android 0.1.18 預覽版](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.1.15-preview)。使用網路對戰、雙人房或掌機連接 Mac 時，雙方都要更新。
+>
+> 以下介紹預覽版功能。[公開版 v1.0-r7](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r7) 搭配 Android 0.1.5 與 **HK v6 · TW v6 · EN v2**，適用於四人在同一個區域網路對戰。使用公開版請看[原版 Android 教學](../../Android.md)。
 
 **已經設定好了嗎？** [跨網路連線](#internet) · [同一個 Wi-Fi](#lan) · [疑難排解](#help)
 
