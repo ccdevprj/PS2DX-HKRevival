@@ -5,7 +5,7 @@
 [下載補丁及 Mesh · Release downloads](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r7)　·　[四人對戰 · 2v2 LAN](#mesh-setup)　·　[Android](Android.md)　·　[光碟核對 · Disc checks](#checksums)
 
 > **DX Mesh 預覽版教學 · Preview guides**　HK v8 · TW v6 · EN v2  
-> Android / RG477M　[香港](docs/android/README.md) · [台灣](docs/android/zh-TW.md) · [English](docs/android/en.md)  
+> Android　[香港](docs/android/README.md) · [台灣](docs/android/zh-TW.md) · [English](docs/android/en.md)  
 > 電腦版 / Desktop　[香港](docs/desktop/README.md) · [台灣](docs/desktop/zh-TW.md) · [English](docs/desktop/en.md)  
 > 網上對戰同兩人房需要相容嘅測試版。公開版 v1.0-r7 仍然係四人區域網絡對戰。  
 > Internet play and two-player rooms require compatible preview apps. The public v1.0-r7 download supports four-player LAN play.
@@ -68,9 +68,8 @@ Use your own clean Japanese disc or an ISO matching the SHA-256 below. Always pa
 在發佈頁核對 `SHA256SUMS.txt`，再用檔案對應的 SHA-256 核對下載。請完整解壓縮。舊版補丁請由原碟重新製作。  
 Check the SHA-256 of `SHA256SUMS.txt` against the release notes, then check your file against its entry. Extract the entire ZIP. Use the named downloads above. The automatic source archives contain guides only. Windows apps are unsigned. Mac apps use local signatures without Apple notarization. Only run a verified copy.
 
-> **下次更新 · Team-only voice chat**  
-> 目前電腦版使用全房語音。下次更新計劃加入隊內語音，讓你只跟隊友通話。  
-> Desktop voice chat currently includes the whole room. The next Mesh update is planned to add team-only voice chat so you can talk privately with your teammate.
+> **電腦版全房語音 · Desktop room chat**  
+> 房內所有人都聽到你講嘢。Everyone in the room can hear you when you speak.
 
 ## 圖解教學 · Quick start
 
@@ -158,7 +157,7 @@ Outside a room, block or unblock a recent player or enter their ID. The list sta
 
 **[Android · 0.1.5 preview](Android.md)**  
 Android 預覽版支援三種譯本。連線另需安裝 ARMSX2 及開啟 PINE，暫無手機語音。  
-The Android preview accepts all three editions. Network testing requires a separate ARMSX2 installation with PINE. Mobile voice is unavailable. Android-to-desktop battles remain unverified.
+The Android preview accepts all three editions. Network testing requires a separate ARMSX2 installation with PINE. Mobile voice is unavailable. For Android-to-desktop play, use the matching preview apps in the guides above.
 
 ## 三語版本及玩法 · Languages and play modes
 
@@ -176,11 +175,11 @@ Use up/down to select and left/right to change a setting. Triangle clears all se
 
 ## 一人斷線，電腦接手 · Mesh CPU takeover
 
-電腦版四人對戰開始後，如果一名玩家（包括房主）斷線，只要其餘三部電腦確認斷線座位及操作紀錄一致，Mesh 就會自動接手該機體，讓大家繼續打完這一局。毋須投票。再有一人斷線、同步失敗或逾時，對戰就會結束。電腦接手的對戰完結後，請重新開四人房。
+電腦版四人對戰開始後，如果一名玩家（包括房主）斷線，只要餘下三人仍然同步，Mesh 就會自動接手該機體，讓大家繼續打完這一局。毋須投票。再有一人斷線、同步失敗或逾時，對戰就會結束。電腦接手的對戰完結後，請重新開四人房。
 
-If one player drops out during a desktop battle, even the host, **Mesh can finish the round as 2 vs 1 + CPU**. The three remaining computers automatically check which seat dropped and compare input histories. If they agree, Mesh generates the missing player's controls. A second disconnect, a mismatch or a timeout ends the battle. Start a new four-player room after a CPU finish.
+If one player drops out during a desktop battle, even the host, **Mesh can finish the round as 2 vs 1 + CPU**. The other three players must stay in sync. A second disconnect, a mismatch or a timeout ends the battle. Start a new four-player room after a CPU finish.
 
-This is a Mesh desktop feature. The patch alone cannot take over a seat. Android takeover has not been verified.
+This is a Mesh desktop feature. The patch alone cannot take over a seat. Use the desktop version for CPU takeover.
 
 <a id="checksums"></a>
 
@@ -203,14 +202,6 @@ These checksums cover the whole ISO. The CRC shown by PCSX2 covers the game exec
 ## 日本語 · クイックガイド
 
 日本版の原盤から翻訳版を作成してください。オフラインではメインメニューで 1P の SELECT を押すと練習機能が使えます。同じ ISO で対戦でき、再戦時も練習機能は自動で無効になります。対戦には同じ LAN 上の PC 4 台と各自の PCSX2 2.8.2、BIOS が必要です。1 人が部屋を作り、招待を残りの 3 人に送ります。各自のゲーム言語は異なっていても構いません。対戦中は練習機能が無効になります。
-
-## 測試範圍 · Compatibility
-
-今次已核對三個版本嘅補丁、譯本匯入同連線秘技鎖定。未有再做四人實戰或手提機實機測試。  
-This release passed patching, import and automated match and rematch cheat checks in all three languages. No new four-player session or physical handheld test was run.
-
-早前版本已用四部 Linux ARM64 虛擬機，以香港繁中、台灣繁中同英文混合連線，完成一場 PCSX2 對戰同一次留房再戰，並逐幀核對秘技鎖定狀態。  
-In a previous release, four Linux ARM64 virtual machines completed a mixed-language PCSX2 match and a same-room rematch. Each player’s built-in cheat lock was checked every frame. This test covered one setup. Physical handhelds, cross-platform matches, voice and disconnect recovery were outside this run.
 
 **[支持我們 · Support CC Dev Project](https://ko-fi.com/ccdevprj)**
 

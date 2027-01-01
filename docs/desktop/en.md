@@ -1,6 +1,6 @@
 # DX Mesh on desktop · Your first match
 
-[繁體中文（香港）](README.md) · [繁體中文（台灣）](zh-TW.md) · **English**　|　[DX project](../../README.md) · [Android / RG477M](../android/en.md)
+[繁體中文（香港）](README.md) · [繁體中文（台灣）](zh-TW.md) · **English**　|　[DX project](../../README.md) · [Android](../android/en.md)
 
 **First game with a friend?** Have the Mac host **1 vs 1** and leave both sides on **Auto**. Use **LAN** on the same home network, or **Internet Battle** if the handheld is on a separate 5G connection. Each player needs their own copy of DX. Only Mesh and the emulator need to run.
 

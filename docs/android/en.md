@@ -1,8 +1,8 @@
-# Play Gundam DX on an RG477M with a friend
+# Play Gundam DX on Android with a friend
 
 [繁體中文（香港）](README.md) · [繁體中文（台灣）](zh-TW.md) · **English**　|　[DX project](../../README.md) · [Desktop setup](../desktop/en.md)
 
-**ARMSX2 runs the game. DX Mesh connects the players.** Set up both apps once. After that, start each online match in Mesh and let it open ARMSX2. Each player uses one device. You can play over Wi-Fi without a USB cable or a computer attached to the handheld.
+**ARMSX2 runs the game. DX Mesh connects the players.** Set up both apps once. After that, start each online match in Mesh and let it open ARMSX2. Each player uses one device. You can play over Wi-Fi without a USB cable or a computer attached to the Android device.
 
 > [!IMPORTANT]
 > **Preview guide** · DX Mesh for Android and Mac · HK v8 · TW v6 · EN v2  
@@ -12,10 +12,10 @@
 
 **Already set up?** [Join over the Internet](#internet) · [Play on the same Wi-Fi](#lan) · [Troubleshooting](#help)
 
-## 1 · Prepare the handheld
+## 1 · Prepare your Android device
 
-- Start with the RG477M on stock Android 14. The example uses **ARMSX2 3.1**, Android 13+ ARM64 build (`a13-armv8.2-sdk33`), and the separate **DX Mesh** Android ARM64 app. The Mesh screenshots use the Hong Kong interface. AetherSX2 can stay installed for offline play. It cannot run these Mesh battles.
-- Copy your own **PS2 BIOS** and **Japanese DX disc backup** to separate folders on the handheld. Use **SLPM-65076 v1.02** or an exact supported translation. Keep at least **5 GB free in internal storage** after copying. The project provides neither the game nor a BIOS.
+- Use a compatible **ARM64 Android phone, tablet or handheld**. The example uses **ARMSX2 3.1**, Android 13+ ARM64 build (`a13-armv8.2-sdk33`), and the separate **DX Mesh** Android ARM64 app. The Mesh screenshots use the Hong Kong interface. AetherSX2 can stay installed for offline play. It cannot run these Mesh battles.
+- Copy your own **PS2 BIOS** and **Japanese DX disc backup** to separate folders on the Android device. Use **SLPM-65076 v1.02** or an exact supported translation. Keep at least **5 GB free in internal storage** after copying. The project provides neither the game nor a BIOS.
 - Obtain ARMSX2 from its developer. Use the matching DX Mesh package and verify its checksum against the release notes. Open each APK from Files. If Android asks, allow that file manager to install the packages, then turn the permission back off. Choose **Update** if Mesh is already installed. Uninstalling can erase the imported game and player profile.
 
 ## 2 · Set up ARMSX2 once
@@ -24,9 +24,9 @@
 2. If you want to test offline, select the game folder at **Pick ROMs Folder**. Keep the initial graphics settings and tap **Apply & Finish**. Check that DX starts, then close the game before joining a room.
 3. In **All Settings → Search settings**, enter `PINE`. Open **PINE (Remote Control)** and turn on **Enable PINE**. Mesh connects to port **28011** on this same device. Keep the default port. **Skip the adb command shown below.** No computer, USB debugging or router forwarding is needed for PINE. Turn PINE off after play if you no longer need it.
 
-![PINE enabled in ARMSX2 on the handheld](dx-android-pine.png)
+![PINE enabled in ARMSX2 on the Android device](dx-android-pine.png)
 
-4. Open **All Settings → Controls → Controller Preview**. Press the D-pad, face buttons and shoulders one at a time. Each should light up separately. Keep the handheld on **Player 1**, even if Mesh assigns you to 3P. For a missing input, find that PS2 button in controller mapping, tap **Bind** and press the physical key you want. Global changes affect other games.
+4. Use the built-in controls or connect a gamepad. Open **All Settings → Controls → Controller Preview**. Press the D-pad, face buttons and shoulders one at a time. Each should light up separately. Keep the Android device on **Player 1**, even if Mesh assigns you to 3P. For a missing input, find that PS2 button in controller mapping, tap **Bind** and press the physical key you want. Global changes affect other games.
 
 ![Use Controller Preview in the Controls tab to check each input](dx-android-controls.png)
 
@@ -35,7 +35,7 @@
 
 ![The four PS2 face buttons mapped to separate Android buttons](dx-android-pad.png)
 
-Android button names can differ from the letters printed on your handheld. Use the preview to identify each key.
+Android button names can differ from the letters printed on your controller. Use the preview to identify each key.
 
 </details>
 
@@ -61,7 +61,7 @@ The screenshot shows **Four players**. For a duel the host must change this to *
 <a id="internet"></a>
 ## 4A · Play on different networks, including a 5G hotspot
 
-**First match with a Mac?** Connect the handheld to the hotspot’s Wi-Fi and leave the Mac on its own network. Let the Mac host. On Android, scroll down to join a friend. You do not have to pick a 5G mode.
+**First match with a Mac?** Connect the Android device to the hotspot’s Wi-Fi and leave the Mac on its own network. Let the Mac host. On Android, scroll down to join a friend. You do not have to pick a 5G mode.
 
 1. **Host on Mac** · In DX Mesh choose PCSX2, your BIOS and your ISO. Choose **Internet Battle**, a side and **1 vs 1**, then **Friends room · 30 min**. When the Mac hosts or joins, Mesh requests a temporary UDP port from the router and asks for its removal on exit. You can switch this off in **Advanced network settings**.
 2. **Or host on Android** · Under **Host a room**, tap **Start a friends room · 30 min**. Only one person opens a room.
@@ -104,7 +104,7 @@ The screenshot shows **Four players**. For a duel the host must change this to *
 
 Here the Gundam has 75 armor left. **L1** sends a critical damage report. It does not give orders to CPU allies.
 
-![The HK v8 damage message on the handheld](DX-zh-HK-v8-signal.png)
+![The HK v8 damage message on the Android device](DX-zh-HK-v8-signal.png)
 
 Mesh locks the built-in cheats during network battles. Keep the emulator at normal speed and avoid pausing, opening settings or loading a save state. This Android preview has no voice chat.
 

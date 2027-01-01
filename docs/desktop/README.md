@@ -1,6 +1,6 @@
 # DX Mesh 電腦版 · 第一次同朋友對戰
 
-**繁體中文（香港）** · [繁體中文（台灣）](zh-TW.md) · [English](en.md)　|　[DX 主頁](../../README.md) · [Android／RG477M 教學](../android/README.md)
+**繁體中文（香港）** · [繁體中文（台灣）](zh-TW.md) · [English](en.md)　|　[DX 主頁](../../README.md) · [Android 教學](../android/README.md)
 
 **第一次兩個人玩？** 建議 Mac 做房主，揀「1 對 1」，兩邊都揀「自動分配」。大家用同一個屋企網絡就揀「區域網絡」。掌機用另一個 5G 網絡就揀「網上對戰」。每人都要有自己嘅 DX，對戰時只需要開住 Mesh 同模擬器。
 
