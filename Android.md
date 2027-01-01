@@ -2,6 +2,12 @@
 
 [返回圖解 · Desktop guide](README.md)　·　[下載 · Download](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r7)　·　[授權 · License](LICENSE.md)
 
+> **DX Mesh 預覽版教學 · Preview guides**　HK v8 · TW v6 · EN v2  
+> Android / RG477M　[香港](docs/android/README.md) · [台灣](docs/android/zh-TW.md) · [English](docs/android/en.md)  
+> 電腦版 / Desktop　[香港](docs/desktop/README.md) · [台灣](docs/desktop/zh-TW.md) · [English](docs/desktop/en.md)  
+> 網上對戰同兩人房需要相容嘅測試版。公開版 v1.0-r7 仍然係四人區域網絡對戰。  
+> Internet play and two-player rooms require compatible preview apps. The public v1.0-r7 download supports four-player LAN play.
+
 **Android 9+ · ARM64 · HK v6 · TW v6 · EN v2**  
 `DX-Mesh-0.1.5-preview-android-arm64.apk` · versionCode 7 · org.ccdev.dxmesh
 

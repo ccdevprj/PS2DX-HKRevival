@@ -4,6 +4,12 @@
 
 [下載補丁及 Mesh · Release downloads](https://github.com/ccdevprj/PS2DX-HKRevival/releases/tag/v1.0-r7)　·　[四人對戰 · 2v2 LAN](#mesh-setup)　·　[Android](Android.md)　·　[光碟核對 · Disc checks](#checksums)
 
+> **DX Mesh 預覽版教學 · Preview guides**　HK v8 · TW v6 · EN v2  
+> Android / RG477M　[香港](docs/android/README.md) · [台灣](docs/android/zh-TW.md) · [English](docs/android/en.md)  
+> 電腦版 / Desktop　[香港](docs/desktop/README.md) · [台灣](docs/desktop/zh-TW.md) · [English](docs/desktop/en.md)  
+> 網上對戰同兩人房需要相容嘅測試版。公開版 v1.0-r7 仍然係四人區域網絡對戰。  
+> Internet play and two-player rooms require compatible preview apps. The public v1.0-r7 download supports four-player LAN play.
+
 適用於 PS2《機動戦士ガンダム 連邦vs.ジオンDX》日版 **SLPM-65076 v1.02**。請自備原碟備份。部分文字仍為日文。  
 For *Mobile Suit Gundam Federation vs. Zeon DX* on PS2. Use your own Japanese disc backup. Some text, including certain player names, remains in Japanese. No game, BIOS or emulator is included.
 
